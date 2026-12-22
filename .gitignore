@@ -1,0 +1,15 @@
+# Pastas de compilação do STM32CubeIDE
+Debug/
+Release/
+
+# Arquivos temporários e de sistema
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.DS_Store
